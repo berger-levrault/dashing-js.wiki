@@ -20,7 +20,7 @@ Elle est composée de deux fichiers :
 * Ce script en [coffeescript](https://en.wikipedia.org/wiki/CoffeeScript) a pour charge d'étendre la classe composant de Dashing : `class Dashing.MonWidget extends Dashing.Widget`
 * Vous définissez ensuite l'interaction entre vos fragments graphiques et les données par l'événement "ondata" dans lequel vous poserez votre code : `onData: (data) ->`
 
-Note : d'autres événements, comme `ready` par exemple, sont disponibles. Inspirez vous des widgets existants.
+_Note : d'autres événements, comme _`ready` _par exemple, sont disponibles. Inspirez vous des widgets existants._
 
 # Quelques exemples :
 
