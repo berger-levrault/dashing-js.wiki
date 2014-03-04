@@ -36,6 +36,7 @@
 - [Widget Hotness Meter](https://gist.github.com/andre-morassut/8670610)
 - [Widget Hotness List](https://gist.github.com/andre-morassut/8705385)
 - [Widget Hotness Number](https://gist.github.com/andre-morassut/8730056)
+- [Widget Text status](https://gist.github.com/andre-morassut/9345208)
 
 ### Installation d'un widget
 
