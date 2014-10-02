@@ -2,11 +2,17 @@
 
 ## About
 
-[dashing-js](https://github.com/kakaruto/dashing-js) est une reimplémentation de [dashing](http://shopify.github.io/dashing/) en nodejs qui a l'avantage d'être en js :trollface: et d'avoir un patch pour fonctionner avec IE.
+[dashing-js](https://github.com/kakaruto/dashing-js) est une ré-implémentation de [dashing](http://shopify.github.io/dashing/) en [node.js](http://nodejs.org/) qui a l'avantage d'être en js :trollface: et d'avoir un patch pour fonctionner avec IE.
 
-## Exemple de dashboard
+## Exemples de dashboard
 
-- [BL.Patient](http://dashboard-pfs:3030/socrate)
+- [Dashboard Santé - BL.Patient](http://dashboard-pfs:3030/socrate)
+- [Dashboard e.Sedit PLA/Gammes autonomes - général](http://dashboard-mtp/prod-mtp)
+- [Dashboard e.Sedit PLA/Gammes autonomes - CESA](http://dashboard-mtp/cesa)
+- [Dashboard e.Sedit PLA/Gammes autonomes - CESA C/S](http://dashboard-mtp/cesa-cs)
+- [Dashboard e.Sedit PLA/Gammes autonomes - Équipe GF](http://dashboard-mtp/gf)
+- [Dashboard e.Sedit PLA/Gammes autonomes - Équipe GRH](http://dashboard-mtp/grh)
+- [Dashboard DTI - Socle](http://dashboard-socle:3030/socle)
 
 ## Installation
 
