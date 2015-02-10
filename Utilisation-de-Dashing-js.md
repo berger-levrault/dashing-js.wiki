@@ -24,7 +24,7 @@
 - Aller dans le répertoire créer par la ligne de commande : `cd nom_du_projet_du_dashboard`
 - Installation des dépendances : `npm install`
 - Lancement du serveur : `dashing-js start`
-- Naviguez vers http://localhost:3030
+- Naviguez vers `http://localhost:3030`
 
 ## Widgets
 
