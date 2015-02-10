@@ -19,9 +19,9 @@
 - Installer nodejs : http://nodejs.org/ et gros bouton install
 - Git, pour windows : http://git-scm.com/download/win (pensez à sélectionner l'ajout de git dans le path de windows)
 - Ouvrir une invite de commande 
-- Installation du package dashing-js : `npm install -g git+https://github.com/kakaruto/dashing-js.git`
-- Aller dans un repertoire qui va contenir le dashboard : `dashing-js new nom_du_projet_du_dashboard`
-- Aller dans le repertoire créer par la ligne de commande : `cd nom_du_projet_du_dashboard`
+- Installation du package dashing-js : `npm install -g git+https://github.com/berger-levrault/dashing-js.git`
+- Aller dans un répertoire qui va contenir le dashboard : `dashing-js new nom_du_projet_du_dashboard`
+- Aller dans le répertoire créer par la ligne de commande : `cd nom_du_projet_du_dashboard`
 - Installation des dépendances : `npm install`
 - Lancement du serveur : `dashing-js start`
 - Naviguez vers http://localhost:3030
